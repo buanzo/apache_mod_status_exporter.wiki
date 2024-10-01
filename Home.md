@@ -4,15 +4,15 @@ I opened the wiki just to host the JSON code for a grafana dashboard and it's in
 
 Once you cloned the repo, created your config.ini, started the service (via the included service unit for systemd or whatever), and added the exporter to your prometheus scrape_configs, follow this instructions to create a dashboard in grafana:
 
-## Open Grafana:
+## Open Grafana
 
 Navigate to your Grafana instance (e.g., http://localhost:3000), and log in.
 
-## Import the Dashboard:
+## Import the Dashboard
 
 In the Grafana UI, click the "+" icon on the left sidebar and select "Import."
 
-## Paste the Dashboard JSON:
+## Paste the Dashboard JSON
 
 In the import screen, paste the following JSON into the text area:
 
@@ -306,11 +306,11 @@ In the import screen, paste the following JSON into the text area:
 }
 ```
 
-## Select Your Prometheus Datasource:
+## Select Your Prometheus Datasource
 
 After pasting the JSON, Grafana will prompt you to select a datasource. Choose your Prometheus instance from the dropdown list.
 
-## Finish the Import:
+## Finish the Import
 
 Click "Import" to load the dashboard. Once imported, the dashboard will be ready and display your metrics.
 
